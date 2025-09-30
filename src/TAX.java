@@ -20,6 +20,7 @@ public class TAX {
             ShippingCost = itemPrice * Tax;
             System.out.println("Shipping Cost is " + ShippingCost);
         }
+
     }
 }
 
